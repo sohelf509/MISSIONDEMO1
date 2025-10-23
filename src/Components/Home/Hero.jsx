@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import slide1 from "../../assets/school1.jpeg";
-import slide2 from "../../assets/school2.jpeg";
+import slide2 from "../../assets/School2.jpeg";
 import slide3 from "../../assets/school3.jpeg";
 import slide4 from "../../assets/school4.jpeg";
 import slide5 from "../../assets/school5.jpeg";
