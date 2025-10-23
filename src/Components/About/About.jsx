@@ -2,6 +2,11 @@ import React from 'react';
 import { MapPin, Phone, Mail } from 'lucide-react';
 import Touch from '../Contact/Touch';
 import Footer from '../Footer/Footer.jsx';
+import school1 from '../../assets/blazer.jpeg';
+import school2 from '../../assets/school6.jpeg';
+import school3 from '../../assets/school5.jpeg';
+import school4 from '../../assets/school3.jpeg';
+import school5 from '../../assets/school4.jpeg';
 
 const About = () => {
   return (
@@ -14,8 +19,8 @@ const About = () => {
             <div className="relative">
               <div className="relative overflow-hidden" style={{ clipPath: 'polygon(0 0, 85% 0, 100% 100%, 0 100%)' }}>
                 <img 
-                  src="https://images.unsplash.com/photo-1562774053-701939374585?w=900&h=700&fit=crop" 
-                  alt="South City International School Building"
+                  src={school1} 
+                  alt="Rahamania Mission Building"
                   className="w-full h-[600px] object-cover"
                 />
               </div>
@@ -38,7 +43,7 @@ const About = () => {
               <div className="relative mb-8 mr-8">
                 <div className="relative overflow-hidden rounded-tl-[100px] rounded-tr-3xl rounded-bl-3xl rounded-br-3xl shadow-2xl border-4 border-white">
                   <img 
-                    src="https://images.unsplash.com/photo-1587616211892-e5e9bc1d2472?w=600&h=350&fit=crop" 
+                    src={school2} 
                     alt="School Playground"
                     className="w-full h-64 object-cover"
                   />
@@ -52,7 +57,7 @@ const About = () => {
               <div className="relative ml-12">
                 <div className="relative overflow-hidden rounded-tl-3xl rounded-tr-[100px] rounded-bl-3xl rounded-br-3xl shadow-2xl border-4 border-white">
                   <img 
-                    src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&h=350&fit=crop" 
+                    src={school3}
                     alt="Learning Activities"
                     className="w-full h-64 object-cover"
                   />
@@ -86,7 +91,7 @@ const About = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-pink-300 to-pink-400 rounded-3xl transform rotate-3 opacity-30"></div>
                 <div className="relative bg-white rounded-3xl overflow-hidden shadow-xl border-4 border-pink-400">
                   <img 
-                    src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=300&fit=crop" 
+                    src={school3} 
                     alt="Teacher and student"
                     className="w-full h-64 object-cover"
                   />
@@ -95,27 +100,23 @@ const About = () => {
 
               {/* Contact Information */}
               <div className="bg-yellow-400 p-6 mt-4">
-                <h3 className="text-xl font-bold mb-4">South City International School</h3>
+                <h3 className="text-xl font-bold mb-4">Rahamania Mission</h3>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
                     <MapPin className="w-5 h-5 flex-shrink-0 mt-1" />
-                    <p>375, Prince Anwar Shah Road, Kolkata, India, West Bengal</p>
+                    <p>Village Amtala, PO Amtala, PS-Nowda, Dist-Murshidabad, PIN 742121, West Bengal, India</p>
                   </div>
                   <div className="flex items-center gap-2">
                     <Phone className="w-5 h-5" />
-                    <p>033 4007 2000</p>
+                    <p>+91 96144 98494</p>
                   </div>
                   <div className="flex items-center gap-2">
                     <Phone className="w-5 h-5" />
-                    <p>033 4007 2444</p>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Phone className="w-5 h-5" />
-                    <p>033 4000 5310</p>
+                    <p>+91 97335 63658</p>
                   </div>
                   <div className="flex items-center gap-2">
                     <Mail className="w-5 h-5" />
-                    <p>info@scis.co.in</p>
+                    <p>rmamtala@gmail.com</p>
                   </div>
                 </div>
                 <button className="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">
@@ -135,19 +136,19 @@ const About = () => {
 
             {/* About Section */}
             <section className="bg-white rounded-lg shadow-md p-8">
-              <h3 className="text-2xl font-bold text-gray-800 mb-6">About US</h3>
+              <h3 className="text-2xl font-bold text-gray-800 mb-6">About Us</h3>
               <div className="space-y-4 text-gray-700 leading-relaxed">
                 <p>
-                  South City International School, located in the heart of Kolkata, is a premier institution known for its commitment to holistic education and academic excellence. It is housed in a 5 storied building comprising a built-up area of 127000 sq.ft.(approx.) and a campus area of 3.6 acres. Established with the vision of nurturing global citizens, the school follows an international curriculum -IGCSE (Cambridge) and is also affiliated to the CISCE.
+                  Rahamania Mission, located in Village Amtala, Murshidabad, is a premier educational institution dedicated to providing quality education and nurturing young minds to become responsible global citizens. We believe in holistic development through academic excellence and character building.
                 </p>
                 <p>
-                  The campus is equipped with state-of-the-art infrastructure designed to support modern learning. Spacious, air-conditioned classrooms are enhanced with advanced audio-visual teaching aids. The school boasts fully equipped science laboratories, two well equipped libraries, computer labs, and an auditorium for cultural events.
+                  Our campus is equipped with modern infrastructure designed to support contemporary learning methods. The school features well-designed classrooms enhanced with modern teaching aids, creating an optimal learning environment for students of all ages.
                 </p>
                 <p>
-                  Sports and co-curricular activities are given significant importance, with multi-sports facilities and well-maintained playground. The school also houses a music room, dance room, art studio, and robotics lab, ensuring an all-rounded development environment. With its world-class amenities and dedicated faculty, South City International School stands as a beacon of quality education in the region.
+                  We place significant emphasis on both academics and co-curricular activities, ensuring an all-rounded development for every student. Our dedicated faculty works tirelessly to provide personalized attention and guidance, helping each student reach their full potential.
                 </p>
                 <p>
-                  It has been 16 years since the inception of the school and the school is running successfully with the assistance and cooperation from all stakeholders.
+                  Through our commitment to excellence and our focus on moral values, Rahamania Mission continues to be a beacon of quality education in the Murshidabad region, shaping future leaders who will make positive contributions to society.
                 </p>
               </div>
             </section>
@@ -158,7 +159,7 @@ const About = () => {
                 <div className="order-2 md:order-1">
                   <h3 className="text-2xl font-bold text-gray-800 mb-4">Vision</h3>
                   <p className="text-gray-700 leading-relaxed">
-                    South City International school is committed to delivering a transformative education that equips students for a dynamic world. Our collaborative environment ignites a passion for growth, enabling students to become proactive leaders. With excellence as our guide, we aim to redefine knowledge ecosystems and shape a better future for all.
+                    Rahamania Mission is committed to delivering a transformative education that equips students for a dynamic world. Our collaborative environment ignites a passion for growth, enabling students to become proactive leaders. With excellence as our guide, we aim to nurture knowledge and values that will shape a better future for all.
                   </p>
                 </div>
                 <div className="order-1 md:order-2">
@@ -166,8 +167,8 @@ const About = () => {
                     <div className="absolute inset-0 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full transform rotate-12 opacity-20"></div>
                     <div className="relative bg-white rounded-3xl overflow-hidden shadow-xl border-4 border-blue-500">
                       <img 
-                        src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&h=400&fit=crop" 
-                        alt="Student playing chess"
+                        src={school4}
+                        alt="Student studying"
                         className="w-full h-64 object-cover"
                       />
                     </div>
@@ -184,7 +185,7 @@ const About = () => {
                     <div className="absolute inset-0 bg-gradient-to-br from-pink-400 to-purple-600 rounded-full transform -rotate-12 opacity-20"></div>
                     <div className="relative bg-white rounded-3xl overflow-hidden shadow-xl border-4 border-purple-500">
                       <img 
-                        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500&h=400&fit=crop" 
+                        src={school5}
                         alt="Students in uniforms"
                         className="w-full h-64 object-cover"
                       />
@@ -194,7 +195,7 @@ const About = () => {
                 <div>
                   <h3 className="text-2xl font-bold text-gray-800 mb-4">Mission</h3>
                   <p className="text-gray-700 leading-relaxed">
-                    Our Mission is to inspire students to discover their potential through lifelong learning in a dynamic and supportive environment. We foster creativity, critical thinking, and curiosity, providing an exceptional education that cultivates success, confidence, and compassion, making a positive impact in communities and beyond.
+                    Our mission is to inspire students to discover their potential through lifelong learning in a dynamic and supportive environment. We foster creativity, critical thinking, and strong moral values, providing quality education that cultivates success, confidence, and compassion, enabling our students to make a positive impact in their communities and beyond.
                   </p>
                 </div>
               </div>

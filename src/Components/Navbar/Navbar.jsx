@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, Menu, X, ChevronDown } from 'lucide-react';
+import logo from '../../assets/logo1.png';
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -17,17 +18,17 @@ const Navbar = () => {
   return (
     <nav className="w-full">
       {/* Top Bar */}
-      <div className="bg-blue-600 text-white py-2 px-4">
+      <div className="bg-green-600 text-white py-2 px-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center text-sm">
           <div className="flex items-center gap-6">
-            <a href="tel:00000000000" className="flex items-center gap-2 hover:opacity-80">
+            <a href="tel:+919614498494" className="flex items-center gap-2 hover:opacity-80">
               <Phone size={16} />
-              <span>000 0000 0000</span>
+              <span>+91-9614498494</span>
             </a>
             <span className="hidden sm:inline">|</span>
-            <a href="mailto:INFO@DEMO.CO.IN" className="flex items-center gap-2 hover:opacity-80">
+            <a href="mailto:rmamtala@gmail.com" className="flex items-center gap-2 hover:opacity-80">
               <Mail size={16} />
-              <span className="hidden sm:inline">INFO@DEMO.CO.IN</span>
+              <span className="hidden sm:inline">rmamtala@gmail.com</span>
             </a>
           </div>
           <div className="flex items-center gap-3">
@@ -61,15 +62,15 @@ const Navbar = () => {
           <div className="flex justify-between items-center py-3">
             {/* Logo */}
             <Link to="/" className="flex items-center">
-              <div className="flex items-center gap-2">
-                <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
-                  <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                  </svg>
-                </div>
-                <div className="text-blue-700">
-                  <div className="font-bold text-lg leading-tight">DEMO</div>
-                  <div className="text-sm font-semibold">MISSION</div>
+              <div className="flex items-center gap-3">
+                <img 
+                  src={logo} 
+                  alt="RAHAMANIA MISSION Logo" 
+                  className="h-16 w-auto object-contain"
+                />
+                <div className="text-green-700">
+                  <div className="font-bold text-xl leading-tight tracking-wide">RAHAMANIA</div>
+                  <div className="text-base font-semibold tracking-wide">MISSION</div>
                 </div>
               </div>
             </Link>
@@ -77,85 +78,79 @@ const Navbar = () => {
             {/* Desktop Menu */}
             <div className="hidden lg:flex items-center gap-6 text-gray-700 font-medium">
               <div className="relative group">
-                <button className="hover:text-blue-600 transition flex items-center gap-1">
+                <button className="hover:text-green-600 transition flex items-center gap-1">
                   About US
                   <ChevronDown size={16} />
                 </button>
                 <div className="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                  <Link to="/about#vision-mission" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Vision & Mission</Link>
+                  <Link to="/about#vision-mission" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Vision & Mission</Link>
                 </div>
               </div>
-              <Link to="/why-us" className="hover:text-blue-600 transition">Why Us?</Link>
+              <Link to="/why-us" className="hover:text-green-600 transition">Why Us?</Link>
               <div className="relative group">
-                <button className="hover:text-blue-600 transition flex items-center gap-1">
+                <button className="hover:text-green-600 transition flex items-center gap-1">
                   Admissions
                   <ChevronDown size={16} />
                 </button>
                 <div className="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                  <Link to="/admissionsapplynow" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Apply Now</Link>
-                  <Link to="/admission-process" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Admission Process</Link>
-                  <Link to="/admissions#fee-structure" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Fee Structure</Link>
-                  <Link to="/admissions#school-timing" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">School Timing</Link>
-                  <Link to="/admissions#uniform" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Uniform</Link>
-                  <Link to="/admissions#upcoming-events" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Upcoming Events</Link>
+                  <Link to="/admissionsapplynow" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Apply Now</Link>
+                  <Link to="/admission-process" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Admission Process</Link>
+                  <Link to="/admissions#fee-structure" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Fee Structure</Link>
+                  <Link to="/admissions#scholarship" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Scholarship</Link>
+                  <Link to="/admissions#school-timing" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">School Timing</Link>
+                  <Link to="/admissions#uniform" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Uniform</Link>
+                  <Link to="/admissions#upcoming-events" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Upcoming Events</Link>
                 </div>
               </div>
               <div className="relative group">
-                <button className="hover:text-blue-600 transition flex items-center gap-1">
-                  News & Events
+                <button className="hover:text-green-600 transition flex items-center gap-1">
+                  Notices & Events
                   <ChevronDown size={16} />
                 </button>
                 <div className="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                  <Link to="/news#toppers" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Toppers</Link>
-                  <Link to="/news#school-events" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">School Events</Link>
+                  <Link to="/news#notices" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Notices</Link>
+                  <Link to="/news#school-events" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">School Events</Link>
                 </div>
               </div>
-              <Link to="/alumni" className="hover:text-blue-600 transition">Incredible Alumni</Link>
+               <Link to="/donate" className="hover:text-green-600 transition">Donate</Link>
+              <Link to="/alumni" className="hover:text-green-600 transition">Incredible Alumni</Link>
               <div className="relative group">
-                <button className="hover:text-blue-600 transition flex items-center gap-1">
+                <button className="hover:text-green-600 transition flex items-center gap-1">
                   Contact Us
                   <ChevronDown size={16} />
                 </button>
                 <div className="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                  <Link to="/contact#contact-info" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">Contact Information</Link>
-                  <Link to="/contact#how-to-reach" className="block px-4 py-3 hover:bg-blue-50 hover:text-blue-600 transition">How to Reach?</Link>
+                  <Link to="/contact#contact-info" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">Contact Information</Link>
+                  <Link to="/contact#how-to-reach" className="block px-4 py-3 hover:bg-green-50 hover:text-green-600 transition">How to Reach?</Link>
                 </div>
               </div>
             </div>
 
             {/* Mobile Menu Button */}
             <button 
+              onClick={() => setIsMobileMenuOpen(true)}
               className="lg:hidden text-gray-700"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
-              {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+              <Menu size={28} />
             </button>
           </div>
         </div>
       </div>
 
       {/* Mobile Sidebar Menu */}
-      <div className={`fixed inset-0 z-50 lg:hidden transition-opacity duration-300 ${isMobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
-        {/* Backdrop */}
-        <div 
-          className="absolute inset-0 bg-black bg-opacity-50"
-          onClick={() => setIsMobileMenuOpen(false)}
-        ></div>
-        
-        {/* Sidebar */}
-        <div className={`absolute right-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 overflow-y-auto ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          {/* Sidebar Header */}
-          <div className="bg-blue-600 p-4">
+      <div className={`fixed inset-0 bg-black bg-opacity-50 z-50 transition-opacity ${isMobileMenuOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
+        <div className={`fixed left-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 ${isMobileMenuOpen ? 'translate-x-0' : '-translate-x-full'}`}>
+          <div className="bg-green-600 p-4">
             <div className="flex justify-between items-start">
-              <div className="flex items-center gap-2">
-                <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center">
-                  <svg className="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                  </svg>
-                </div>
+              <div className="flex items-center gap-3">
+                <img 
+                  src={logo} 
+                  alt="RAHAMANIA MISSION Logo" 
+                  className="h-14 w-auto object-contain bg-white rounded-full p-1"
+                />
                 <div className="text-white">
-                  <div className="font-bold text-base leading-tight">DEMO</div>
-                  <div className="text-xs font-semibold">MISSION</div>
+                  <div className="font-bold text-lg leading-tight tracking-wide">RAHAMANIA</div>
+                  <div className="text-sm font-semibold tracking-wide">MISSION</div>
                 </div>
               </div>
               <button 
@@ -170,10 +165,10 @@ const Navbar = () => {
           {/* Sidebar Menu Items */}
           <div className="p-4 space-y-1 text-gray-700">
             <div className="border-b border-gray-200">
-               <Link to="/" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded">Home</Link>
+               <Link to="/" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-green-600 transition-colors rounded">Home</Link>
               <button 
                 onClick={() => toggleDropdown('about')}
-                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded"
+                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-green-600 transition-colors rounded"
               >
                 About US
                 <ChevronDown 
@@ -182,16 +177,16 @@ const Navbar = () => {
                 />
               </button>
               <div className={`overflow-hidden transition-all duration-300 ${openDropdown === 'about' ? 'max-h-60 mb-2' : 'max-h-0'}`}>
-                <Link to="/about#vision-mission" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Vision & Mission</Link>
+                <Link to="/about#vision-mission" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Vision & Mission</Link>
               </div>
             </div>
 
-            <Link to="/why-us" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded">Why Us?</Link>
+            <Link to="/why-us" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-green-600 transition-colors rounded">Why Us?</Link>
 
             <div className="border-b border-gray-200">
               <button 
                 onClick={() => toggleDropdown('admissions')}
-                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded"
+                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-green-600 transition-colors rounded"
               >
                 Admissions
                 <ChevronDown 
@@ -200,19 +195,20 @@ const Navbar = () => {
                 />
               </button>
               <div className={`overflow-hidden transition-all duration-300 ${openDropdown === 'admissions' ? 'max-h-96 mb-2' : 'max-h-0'}`}>
-                <Link to="/admissionsapplynow" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600   active:bg-green-50 active:text-blue-600 transition-colors rounded">Apply Now</Link>
-                <Link to="/admission-process" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Admission Process</Link>
-                <Link to="/admissions#fee-structure" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Fee Structure</Link>
-                <Link to="/admissions#school-timing" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">School Timing</Link>
-                <Link to="/admissions#uniform" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Uniform</Link>
-                <Link to="/admissions#upcoming-events" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Upcoming Events</Link>
+                <Link to="/admissionsapplynow" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600   active:bg-green-50 active:text-green-600 transition-colors rounded">Apply Now</Link>
+                <Link to="/admission-process" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Admission Process</Link>
+                <Link to="/admissions#fee-structure" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Fee Structure</Link>
+                <Link to="/admissions#scholarship" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Scholarship</Link>
+                <Link to="/admissions#school-timing" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">School Timing</Link>
+                <Link to="/admissions#uniform" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Uniform</Link>
+                <Link to="/admissions#upcoming-events" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Upcoming Events</Link>
               </div>
             </div>
             
             <div className="border-b border-gray-200">
               <button 
                 onClick={() => toggleDropdown('news')}
-                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded"
+                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-green-600 transition-colors rounded"
               >
                 News & Events
                 <ChevronDown 
@@ -221,17 +217,17 @@ const Navbar = () => {
                 />
               </button>
               <div className={`overflow-hidden transition-all duration-300 ${openDropdown === 'news' ? 'max-h-40 mb-2' : 'max-h-0'}`}>
-                <Link to="/news#toppers" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Toppers</Link>
-                <Link to="/news#school-events" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">School Events</Link>
+                <Link to="/news#notices" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Notices</Link>
+                <Link to="/news#school-events" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">School Events</Link>
               </div>
             </div>
-            
-            <Link to="/alumni" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded">Incredible Alumni</Link>
+            <Link to="/donate" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-green-600 transition-colors rounded">Donate</Link>
+            <Link to="/alumni" onClick={closeMobileMenu} className="block py-3 border-b border-gray-200 font-medium active:bg-green-50 active:text-green-600 transition-colors rounded">Incredible Alumni</Link>
             
             <div className="border-b border-gray-200">
               <button 
                 onClick={() => toggleDropdown('contact')}
-                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-blue-600 transition-colors rounded"
+                className="w-full flex justify-between items-center py-3 text-left font-medium active:bg-green-50 active:text-green-600 transition-colors rounded"
               >
                 Contact Us
                 <ChevronDown 
@@ -240,8 +236,8 @@ const Navbar = () => {
                 />
               </button>
               <div className={`overflow-hidden transition-all duration-300 ${openDropdown === 'contact' ? 'max-h-40 mb-2' : 'max-h-0'}`}>
-                <Link to="/contact#contact-info" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">Contact Information</Link>
-                <Link to="/contact#how-to-reach" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-blue-600 transition-colors rounded">How to Reach?</Link>
+                <Link to="/contact#contact-info" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">Contact Information</Link>
+                <Link to="/contact#how-to-reach" onClick={closeMobileMenu} className="block py-2 pl-6 text-gray-600 active:bg-green-50 active:text-green-600 transition-colors rounded">How to Reach?</Link>
               </div>
             </div>
           </div>

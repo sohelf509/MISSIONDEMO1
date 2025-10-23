@@ -84,7 +84,7 @@ const Donation = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50 py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
@@ -101,7 +101,7 @@ const Donation = () => {
         <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
           <form onSubmit={handleSubmit}>
             {/* Amount Selection Section */}
-            <div className="p-8 bg-gradient-to-r from-purple-600 to-pink-600 text-white">
+            <div className="p-8 bg-gradient-to-r from-green-600 to-emerald-600 text-white">
               <h2 className="text-2xl font-bold mb-6">Select Donation Amount</h2>
               
               {/* Predefined Amounts */}
@@ -113,7 +113,7 @@ const Donation = () => {
                     onClick={() => handleAmountSelect(value)}
                     className={`py-4 px-4 rounded-lg font-semibold transition-all duration-300 ${
                       selectedAmount === value
-                        ? 'bg-white text-purple-600 scale-105 shadow-lg'
+                        ? 'bg-white text-green-600 scale-105 shadow-lg'
                         : 'bg-white/20 hover:bg-white/30 text-white'
                     }`}
                   >
@@ -165,7 +165,7 @@ const Donation = () => {
                     name="name"
                     value={donorInfo.name}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
                     placeholder="John Doe"
                     required
                   />
@@ -180,7 +180,7 @@ const Donation = () => {
                     name="email"
                     value={donorInfo.email}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
                     placeholder="john@example.com"
                     required
                   />
@@ -195,7 +195,7 @@ const Donation = () => {
                     name="phone"
                     value={donorInfo.phone}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
                     placeholder="+91 98765 43210"
                     required
                   />
@@ -210,7 +210,7 @@ const Donation = () => {
                     name="message"
                     value={donorInfo.message}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
                     placeholder="Your message"
                   />
                 </div>
@@ -228,8 +228,8 @@ const Donation = () => {
                   onClick={() => setPaymentMethod('razorpay')}
                   className={`p-6 border-2 rounded-lg transition-all duration-300 ${
                     paymentMethod === 'razorpay'
-                      ? 'border-purple-600 bg-purple-50 shadow-lg'
-                      : 'border-gray-300 hover:border-purple-400'
+                      ? 'border-green-600 bg-green-50 shadow-lg'
+                      : 'border-gray-300 hover:border-green-400'
                   }`}
                 >
                   <div className="flex flex-col items-center">
@@ -247,8 +247,8 @@ const Donation = () => {
                   onClick={() => setPaymentMethod('stripe')}
                   className={`p-6 border-2 rounded-lg transition-all duration-300 ${
                     paymentMethod === 'stripe'
-                      ? 'border-purple-600 bg-purple-50 shadow-lg'
-                      : 'border-gray-300 hover:border-purple-400'
+                      ? 'border-green-600 bg-green-50 shadow-lg'
+                      : 'border-gray-300 hover:border-green-400'
                   }`}
                 >
                   <div className="flex flex-col items-center">
@@ -266,8 +266,8 @@ const Donation = () => {
                   onClick={() => setPaymentMethod('paypal')}
                   className={`p-6 border-2 rounded-lg transition-all duration-300 ${
                     paymentMethod === 'paypal'
-                      ? 'border-purple-600 bg-purple-50 shadow-lg'
-                      : 'border-gray-300 hover:border-purple-400'
+                      ? 'border-green-600 bg-green-50 shadow-lg'
+                      : 'border-gray-300 hover:border-green-400'
                   }`}
                 >
                   <div className="flex flex-col items-center">
@@ -285,7 +285,7 @@ const Donation = () => {
             <div className="p-8">
               <button
                 type="submit"
-                className="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-bold py-4 px-6 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
+                className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white font-bold py-4 px-6 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
               >
                 Proceed to Payment
               </button>
@@ -299,19 +299,19 @@ const Donation = () => {
 
         {/* Impact Section */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="bg-white p-6 rounded-lg shadow-md text-center">
+          <div className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
             <div className="text-4xl mb-2">📚</div>
-            <h3 className="font-bold text-lg mb-2">Education Support</h3>
+            <h3 className="font-bold text-lg mb-2 text-green-700">Education Support</h3>
             <p className="text-gray-600 text-sm">Help students access quality education</p>
           </div>
-          <div className="bg-white p-6 rounded-lg shadow-md text-center">
+          <div className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
             <div className="text-4xl mb-2">🏫</div>
-            <h3 className="font-bold text-lg mb-2">Infrastructure</h3>
+            <h3 className="font-bold text-lg mb-2 text-green-700">Infrastructure</h3>
             <p className="text-gray-600 text-sm">Build better learning facilities</p>
           </div>
-          <div className="bg-white p-6 rounded-lg shadow-md text-center">
+          <div className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
             <div className="text-4xl mb-2">👨‍🎓</div>
-            <h3 className="font-bold text-lg mb-2">Scholarships</h3>
+            <h3 className="font-bold text-lg mb-2 text-green-700">Scholarships</h3>
             <p className="text-gray-600 text-sm">Support deserving students</p>
           </div>
         </div>

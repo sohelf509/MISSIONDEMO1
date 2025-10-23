@@ -31,102 +31,109 @@ const Touch = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 p-4 md:p-8">
-      <div className="max-w-7xl mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
-        <div className="grid md:grid-cols-2">
+    <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 p-4 sm:p-6 md:p-8 lg:p-10">
+      <div className="max-w-7xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-2">
           {/* Left Section - Contact Info */}
-          <div className="bg-blue-700 text-white p-8 md:p-12">
-            <h1 className="text-3xl md:text-4xl font-bold mb-2">
+          <div className="bg-gradient-to-br from-green-600 to-emerald-700 text-white p-6 sm:p-8 md:p-10 lg:p-12">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2">
               Connect with us
             </h1>
-            <p className="text-lg mb-8">We'd love to hear from you!</p>
+            <p className="text-base sm:text-lg mb-6 sm:mb-8">We'd love to hear from you!</p>
 
-            <div className="flex items-start gap-3 mb-8">
-              <MapPin className="w-6 h-6 mt-1 flex-shrink-0" />
-              <div>
+            <div className="flex items-start gap-3 mb-6 sm:mb-8">
+              <MapPin className="w-5 h-5 sm:w-6 sm:h-6 mt-1 flex-shrink-0" />
+              <div className="text-sm sm:text-base">
                 <p className="font-semibold">
-                  375, Green Valley Rd, Sunshine Complex, Midtown, Demo City , Westland
+                  Rahamania Mission
                 </p>
-                <p>India, West Bengal</p>
+                <p>Village Amtala, PO Amtala</p>
+                <p>PS-Nowda, Dist-Murshidabad</p>
+                <p>PIN 742121, West Bengal, India</p>
               </div>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8 mb-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 mb-6 sm:mb-8">
               <div>
-                <h3 className="font-semibold mb-3">
+                <h3 className="font-semibold mb-3 text-sm sm:text-base">
                   Admission Inquiry Number & Email
                 </h3>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center gap-2 mb-2 text-sm sm:text-base">
                   <Phone className="w-4 h-4" />
-                  <span>+91 00000 00000</span>
+                  <span>+91 96144 98494</span>
                 </div>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 text-sm">
                   <Mail className="w-4 h-4" />
-                  <span className="text-sm">admissions@demo.co.in</span>
+                  <span className="break-all">rmamtala@gmail.com</span>
                 </div>
               </div>
 
               <div>
-                <h3 className="font-semibold mb-3">
-                  School Contact Numbers & Email
+                <h3 className="font-semibold mb-3 text-sm sm:text-base">
+                  School Contact Numbers
                 </h3>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center gap-2 mb-2 text-sm sm:text-base">
                   <Phone className="w-4 h-4" />
-                  <span>000 0000 0000</span>
+                  <span>+91 96144 98494</span>
                 </div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center gap-2 mb-2 text-sm sm:text-base">
                   <Phone className="w-4 h-4" />
-                  <span>000 0000 0000</span>
+                  <span>+91 97335 63658</span>
                 </div>
-                <div className="flex items-center gap-2 mb-2">
-                  <Phone className="w-4 h-4" />
-                  <span>000 0000 0000</span>
-                </div>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 text-sm">
                   <Mail className="w-4 h-4" />
-                  <span className="text-sm">info@DEMO.co.in</span>
+                  <span className="break-all">rmamtala@gmail.com</span>
                 </div>
               </div>
             </div>
 
-            {/* Map Section */}
-            <div className="bg-white rounded-lg overflow-hidden">
-              <div className="p-4">
-                <h3 className="text-gray-800 font-bold mb-1">
-                  DEMO International School
+            {/* Google Map Section */}
+            <div className="bg-white rounded-lg overflow-hidden shadow-lg">
+              <div className="p-3 sm:p-4">
+                <h3 className="text-gray-800 font-bold mb-1 text-sm sm:text-base">
+                  Rahamania Mission
                 </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  375, Green Valley Rd, Sunshine Complex, Midtown, Demo City,
-                  Westland – 700068, India.
+                <p className="text-gray-600 text-xs sm:text-sm mb-2">
+                  Village Amtala, PO Amtala, PS-Nowda, Dist-Murshidabad, PIN 742121, West Bengal, India
                 </p>
-                <a href="#" className="text-blue-600 text-sm hover:underline">
+                <a 
+                  href="https://maps.app.goo.gl/wN3NyMrunLPqrQ9D8" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-green-600 text-xs sm:text-sm hover:underline font-medium"
+                >
                   View larger map
                 </a>
               </div>
-              <div className="bg-gradient-to-br from-blue-100 to-blue-200 h-64 flex items-center justify-center text-gray-600 relative overflow-hidden">
-                <div className="absolute inset-0 opacity-20">
-                  <div className="absolute top-10 left-10 w-32 h-32 border-2 border-gray-400 rounded"></div>
-                  <div className="absolute top-20 right-20 w-24 h-24 border-2 border-gray-400 rounded"></div>
-                  <div className="absolute bottom-10 left-1/3 w-20 h-20 border-2 border-gray-400 rounded"></div>
-                </div>
-                <MapPin className="w-16 h-16 text-red-600 z-10 drop-shadow-lg" />
+              {/* Google Maps Embed */}
+              <div className="h-48 sm:h-56 md:h-64">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3300.2890441413347!2d88.43448727479739!3d23.92724558196513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f9695f7b0189c9%3A0xd1becb19315bfe5b!2sRAHAMANIA%20MISSION!5e1!3m2!1sen!2sin!4v1761196822075!5m2!1sen!2sin"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen=""
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Rahamania Mission Location"
+                ></iframe>
               </div>
             </div>
           </div>
 
           {/* Right Section - Form */}
-          <div className="p-8 md:p-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-2">
+          <div className="p-6 sm:p-8 md:p-10 lg:p-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-2">
               Get In Touch
             </h2>
-            <p className="text-gray-600 mb-8">
+            <p className="text-gray-600 mb-6 sm:mb-8 text-sm sm:text-base">
               Drop us your details for a quick response.
             </p>
 
-            <div className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-4">
+            <div className="space-y-4 sm:space-y-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Student's Name*
                   </label>
                   <input
@@ -134,12 +141,12 @@ const Touch = () => {
                     name="studentName"
                     value={formData.studentName}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
                     placeholder="Enter student's name"
                   />
                 </div>
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Date of Birth*{" "}
                     <span className="text-gray-400 text-xs">
                       Eg. 14/01/2005
@@ -150,21 +157,21 @@ const Touch = () => {
                     name="dateOfBirth"
                     value={formData.dateOfBirth}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
                   />
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Gender*
                   </label>
                   <select
                     name="gender"
                     value={formData.gender}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent bg-white"
                   >
                     <option value="">Select</option>
                     <option value="male">Male</option>
@@ -173,14 +180,14 @@ const Touch = () => {
                   </select>
                 </div>
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Class Applying for*
                   </label>
                   <select
                     name="classApplying"
                     value={formData.classApplying}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent bg-white"
                   >
                     <option value="">Select</option>
                     <option value="nursery">Nursery</option>
@@ -199,9 +206,9 @@ const Touch = () => {
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Parents' Name*
                   </label>
                   <input
@@ -209,16 +216,16 @@ const Touch = () => {
                     name="parentsName"
                     value={formData.parentsName}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
                     placeholder="Enter parent's name"
                   />
                 </div>
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Phone Number*
                   </label>
                   <div className="flex gap-2">
-                    <select className="px-3 py-2 border border-gray-300 rounded-md bg-white text-sm">
+                    <select className="px-2 sm:px-3 py-2 border border-gray-300 rounded-md bg-white text-xs sm:text-sm flex-shrink-0">
                       <option>🇮🇳 +91</option>
                     </select>
                     <input
@@ -226,20 +233,21 @@ const Touch = () => {
                       name="phoneNumber"
                       value={formData.phoneNumber}
                       onChange={handleChange}
-                      className="flex-1 px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="flex-1 px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent min-w-0"
                       placeholder="Enter phone number"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+              {/* Fixed WhatsApp and Email Row */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="w-full">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     WhatsApp Number*
                   </label>
                   <div className="flex gap-2">
-                    <select className="px-3 py-2 border border-gray-300 rounded-md bg-white text-sm">
+                    <select className="px-2 sm:px-3 py-2 border border-gray-300 rounded-md bg-white text-xs sm:text-sm flex-shrink-0">
                       <option>🇮🇳 +91</option>
                     </select>
                     <input
@@ -247,13 +255,13 @@ const Touch = () => {
                       name="whatsappNumber"
                       value={formData.whatsappNumber}
                       onChange={handleChange}
-                      className="flex-1 px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="flex-1 px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent min-w-0"
                       placeholder="Enter WhatsApp number"
                     />
                   </div>
                 </div>
-                <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                <div className="w-full">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Email*
                   </label>
                   <input
@@ -261,29 +269,29 @@ const Touch = () => {
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
                     placeholder="Enter email address"
                   />
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     School Tour Required*
                   </label>
                   <select
                     name="schoolTourRequired"
                     value={formData.schoolTourRequired}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent bg-white"
                   >
                     <option value="No">No</option>
                     <option value="Yes">Yes</option>
                   </select>
                 </div>
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Schedule School Tour
                   </label>
                   <input
@@ -291,21 +299,21 @@ const Touch = () => {
                     name="scheduleTour"
                     value={formData.scheduleTour}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
                   />
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     School Tour Time Slot
                   </label>
                   <select
                     name="tourTimeSlot"
                     value={formData.tourTimeSlot}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent bg-white"
                   >
                     <option value="">Select</option>
                     <option value="morning">Morning (9 AM - 12 PM)</option>
@@ -314,14 +322,14 @@ const Touch = () => {
                   </select>
                 </div>
                 <div>
-                  <label className="block text-gray-700 mb-2 text-sm">
+                  <label className="block text-gray-700 mb-2 text-xs sm:text-sm font-medium">
                     Source of Information*
                   </label>
                   <select
                     name="sourceOfInfo"
                     value={formData.sourceOfInfo}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                    className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent bg-white"
                   >
                     <option value="">Select</option>
                     <option value="website">Website</option>
@@ -334,10 +342,10 @@ const Touch = () => {
                 </div>
               </div>
 
-              <div className="flex justify-center pt-4">
+              <div className="flex justify-center pt-4 sm:pt-6">
                 <button
                   onClick={handleSubmit}
-                  className="bg-yellow-400 hover:bg-yellow-500 text-gray-800 font-bold py-3 px-16 rounded-md transition duration-300 shadow-md hover:shadow-lg"
+                  className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-bold py-2.5 sm:py-3 px-12 sm:px-16 rounded-lg transition duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 text-sm sm:text-base"
                 >
                   SUBMIT
                 </button>
